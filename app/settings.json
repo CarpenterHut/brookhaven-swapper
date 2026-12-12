@@ -1,0 +1,11 @@
+{
+  "autoload": {
+    "psr-4": {
+      "BrookhavenSwapper": "src/"
+    }
+  },
+  "require": {
+    "php": ">=8.0"
+  },
+  "rev": "24zk-9996"
+}
